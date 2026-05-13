@@ -1,0 +1,18 @@
+﻿{
+  "webfrontend": {
+    "type": "project.v0",
+    "path": "../AspireSample.Web/AspireSample.Web.csproj",
+    "env": {
+      "services__apiservice__http__0": "{apiservice.bindings.http.url}",
+      "services__apiservice__https__0": "{apiservice.bindings.https.url}"
+    },
+    "bindings": {
+      "https": {
+        "scheme": "https",
+        "protocol": "tcp",
+        "transport": "http",
+        "external": true
+      }
+    }
+  }
+}
